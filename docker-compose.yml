@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  jupyter:
+    build: .
+    container_name: jupyterlab
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./work:/home/jovyan/work
+    command: >
+      bash -c "
+      if [ ! -d /home/jovyan/work/.git ]; then
+        git clone https://github.com/jmalmira/statistics.git /home/jovyan/work;
+      fi &&
+      start-notebook.sh --NotebookApp.token=''
+      "
