@@ -1,6 +1,6 @@
 ### Entorno prácticas estadística 1º GII UM (Windows con Docker Desktop)
 1. Descargar los ficheros `Dockerfile` y `docker-compose.yml` en una carpeta `practicas` en el Escritorio
-2. Ejecutar `docker compose up --build` en una consola de Windows
+2. Ejecutar `docker compose up -d --build` en una consola de Windows
 3. Acceder a `localhost:8888` en el navegador
 4. `(Trabajar en las prácticas)`
 5. Al terminar, ejecutar `docker compose down` en la consola
