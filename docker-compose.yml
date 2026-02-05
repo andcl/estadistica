@@ -1,7 +1,9 @@
-version: "3.9"
-
 services:
   jupyter:
+    user: root
+    environment:
+      - CHOWN_HOME=yes
+      - CHOWN_HOME_OPTS=-R
     build: .
     container_name: jupyterlab
     ports:
